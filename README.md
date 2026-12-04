@@ -117,9 +117,9 @@ valida el formato con una expresion regular y se pasa como `String` al `Prepared
 
 ## Diagramas
 
-- [Diagrama de clases](docs/diagrama-de-clases.md) - dominio, excepciones y capas
+- [Diagrama de clases](docs/diagrama-de-clases.md) - modelo de dominio
 - [Modelo de datos](docs/modelo-de-datos.md) - conceptual, logico y fisico
-- [GestorCanchas.drawio](docs/GestorCanchas.drawio) - los cinco diagramas editables en draw.io
+- [GestorCanchas.drawio](docs/GestorCanchas.drawio) - diagrama de clases, DER y modelo logico, editables en draw.io
 
 ## Colecciones usadas
 
