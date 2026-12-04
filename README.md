@@ -115,6 +115,11 @@ El `App` las atrapa a todas con un solo `catch (ReservaException)`, y maneja por
 **La fecha se maneja como texto en formato `AAAA-MM-DD`.** En la base la columna es `DATE`. En Java se
 valida el formato con una expresion regular y se pasa como `String` al `PreparedStatement`.
 
+## Diagramas
+
+- [Diagrama de clases](docs/diagrama-de-clases.md) - dominio, excepciones y capas
+- [Modelo de datos](docs/modelo-de-datos.md) - conceptual, logico y fisico
+
 ## Colecciones usadas
 
 | Coleccion | Donde | Para que |
